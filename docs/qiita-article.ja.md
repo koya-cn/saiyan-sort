@@ -1,19 +1,3 @@
----
-title: ドラゴンボールのゼンカイパワーでソートしてみた：ジョークソート「サイヤ人ソート」
-tags:
-  - Python
-  - アルゴリズム
-  - ソート
-  - ネタ
-  - ジョーク
-private: false
-updated_at: ''
-id: null
-organization_url_name: null
-slide: false
-ignorePublish: true
----
-
 ## はじめに
 世の中には「ジョークソート」と呼ばれるソートアルゴリズムのジャンルがあることをご存じでしょうか。実用性はゼロですが、「ソートとは何か」を考えさせてくれる（かもしれない）ネタアルゴリズムたちです。
 
