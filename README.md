@@ -1,5 +1,7 @@
 # Saiyan Sort
 
+**English** | [日本語](README.ja.md)
+
 > The array is sorted. The original power levels (your data) are gone.
 
 ![Saiyan Sort demo: elements that fall behind their rival get a Zenkai boost until the array is sorted](assets/saiyan-sort-demo.gif)
