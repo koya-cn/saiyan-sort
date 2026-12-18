@@ -2,6 +2,8 @@
 
 > The array is sorted. The original power levels (your data) are gone.
 
+![Saiyan Sort demo: elements that fall behind their rival get a Zenkai boost until the array is sorted](assets/saiyan-sort-demo.gif)
+
 Saiyan Sort is a **joke sorting algorithm** in the tradition of [Stalin Sort](https://github.com/gustavo-depaula/stalin-sort).
 
 Stalin Sort deletes every element that is out of order. Saiyan Sort deletes nothing and swaps nothing.
@@ -107,6 +109,16 @@ This is not a sorting algorithm. It is a data tampering device that happens to p
 
 ```bash
 python -m pytest
+```
+
+## Regenerating the demo GIF
+
+The GIF above is drawn from the real `saiyan_sort` output. To rebuild it (optionally with your own values):
+
+```bash
+pip install pillow
+python scripts/make_demo_gif.py                 # default: 20 5 40 80 10 200 150 400
+python scripts/make_demo_gif.py 9 1 8 2 7 3
 ```
 
 ## Disclaimer
