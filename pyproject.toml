@@ -1,0 +1,11 @@
+[project]
+name = "saiyan-sort"
+version = "0.1.0"
+description = "A joke sorting algorithm: elements that fall behind come back stronger (Zenkai boost)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
